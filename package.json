@@ -1,0 +1,53 @@
+{
+  "name": "@andestec/api-parametros-perfilamiento",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@andestec/api-dispositivos": "git+https://github.com/CristobalEfveliz/APIDispositivo-NestJS.git#main",
+    "@andestec/api-parametros": "git+https://github.com/CristobalEfveliz/APIParametros-NestJS.git#main"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^9.0.0 || ^10.0.0 || ^11.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CristobalEfveliz/APIParametros-Perfilamiento-NestJS.git"
+  },
+  "homepage": "https://github.com/CristobalEfveliz/APIParametros-Perfilamiento-NestJS#readme",
+  "bugs": {
+    "url": "https://github.com/CristobalEfveliz/APIParametros-Perfilamiento-NestJS/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "jest": {
+    "moduleFileExtensions": ["js", "json", "ts"],
+    "rootDir": "src",
+    "testRegex": ".*\\.spec\\.ts$",
+    "transform": {
+      "^.+\\.(t|j)s$": ["ts-jest", { "diagnostics": { "ignoreCodes": [151002] } }]
+    },
+    "moduleNameMapper": {
+      "^(\\.{1,2}/.*)\\.js$": "$1"
+    },
+    "testEnvironment": "node"
+  }
+}
